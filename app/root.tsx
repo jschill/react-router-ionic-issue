@@ -6,7 +6,7 @@ import {
   Scripts,
   ScrollRestoration,
 } from "react-router";
-import { IonApp, IonButton, setupIonicReact } from "@ionic/react/dist/index.js";
+import { IonApp, setupIonicReact } from "@ionic/react";
 setupIonicReact();
 import type { Route } from "./+types/root";
 import "./app.css";

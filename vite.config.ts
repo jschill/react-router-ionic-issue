@@ -8,5 +8,8 @@ export default defineConfig({
     minify: false,
     target: "esnext",
   },
+  ssr: {
+    noExternal: ["@ionic/react"],
+  },
   plugins: [tailwindcss(), reactRouter(), tsconfigPaths()],
 } satisfies UserConfig);
